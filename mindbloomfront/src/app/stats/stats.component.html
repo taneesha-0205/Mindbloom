@@ -1,0 +1,23 @@
+<div class="stats-container">
+  <h2>Your Weekly Mood Journey</h2>
+  <p>Click on any point to see the mood recorded for that day.</p>
+
+  <div class="chart-box">
+    <canvas #moodCanvas width="600" height="350"></canvas>
+  </div>
+
+  <div *ngIf="selectedDay" class="selection-box">
+    You selected <b>{{selectedDay}}</b>.
+    Your mood was recorded as <b>{{selectedMood}}</b> ({{selectedScore}}/5).
+  </div>
+
+  <div class="legend-box">
+    <span class="legend excellent">5: Excellent 🤩</span>
+    <span class="legend great">4: Great 😄</span>
+    <span class="legend okay">3: Okay 🙂</span>
+    <span class="legend low">2: Low 😐</span>
+    <span class="legend terrible">1: Terrible 😞</span>
+  </div>
+
+  <button class="next-btn">Next: view mood count →</button>
+</div>

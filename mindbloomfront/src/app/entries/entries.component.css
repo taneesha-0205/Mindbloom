@@ -1,0 +1,250 @@
+/* 🌸 Mood Tracker Container */
+.mood-tracker-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #fff5fb, #fceffd);
+  padding: 2.5rem;
+  border-radius: 16px;
+  max-width: 960px;
+  margin: 2rem auto;
+  box-shadow: 0 12px 24px rgba(220, 170, 255, 0.15);
+  animation: fadeIn 1s ease;
+}
+
+/* ✨ Fade-in Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🌼 Header */
+.tracker-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-icon {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #ff85c1;
+}
+
+.tracker-header h1 {
+  font-size: 2.5rem;
+  color: #a15ec7;
+  margin: 0;
+  font-weight: 700;
+}
+
+.tracker-header p {
+  font-size: 1.05rem;
+  color: #777;
+  margin-top: 0.3rem;
+}
+
+/* 📅 Calendar Container */
+.calendar-container {
+  background: #fff8fc;
+  border: 2px dashed #ffc9e8;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: inset 0 0 10px rgba(255, 209, 238, 0.15);
+}
+
+/* 📆 Calendar Header */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: #b058cc;
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+}
+
+.calendar-header button {
+  background: linear-gradient(145deg, #ffc9e8, #ffd6f0);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.calendar-header button:hover {
+  background: #ffb4dc;
+  transform: scale(1.05);
+}
+
+/* 📅 Calendar Grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.6rem;
+}
+
+.calendar-day {
+  background-color: #ffffff;
+  border: 1px solid #f3d5ea;
+  height: 60px;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 500;
+  position: relative;
+  color: #555;
+}
+
+.calendar-day:hover {
+  background-color: #f9e4ff;
+  transform: scale(1.03);
+  box-shadow: 0 0 4px #e7b2f1;
+}
+
+.calendar-day.selected {
+  background-color: #f3dbff;
+  border: 2px solid #cc89e4;
+  font-weight: bold;
+  color: #4a006d;
+}
+
+.calendar-day.empty {
+  background-color: transparent;
+  border: none;
+  cursor: default;
+}
+
+/* 🎭 Mood Emoji on Calendar */
+.mood-emoji {
+  display: block;
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* 😊 Mood Selection Card */
+.mood-selection-card {
+  background-color: #fff4fa;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 2px solid #fcd2f0;
+  box-shadow: inset 0 0 10px rgba(255, 215, 240, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.mood-selection-card:hover {
+  box-shadow: inset 0 0 12px rgba(255, 215, 240, 0.5);
+}
+
+.mood-selection-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #993bbb;
+  font-size: 1.6rem;
+}
+
+/* 🧠 Mood Grid */
+.mood-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* 🟣 Mood Item */
+.mood-item {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mood-item:hover {
+  transform: scale(1.08);
+}
+
+.mood-circle {
+  width: 65px;
+  height: 65px;
+  background-color: #f8e8ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.4rem;
+  font-size: 1.7rem;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.mood-item.selected .mood-circle {
+  border-color: #be5fe4;
+  background-color: #ecd2fb;
+}
+
+.mood-label {
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+/* 💾 Buttons */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.save-button,
+.next-button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(180, 150, 200, 0.15);
+}
+
+.save-button {
+  background-color: #ffccf9;
+  color: #5a2d7a;
+}
+
+.save-button:hover {
+  background-color: #f9b7f7;
+  transform: translateY(-2px);
+}
+
+.next-button {
+  background-color: #cbf3e4;
+  color: #205937;
+}
+
+.next-button:hover {
+  background-color: #b0e8d1;
+  transform: translateY(-2px);
+}
+
+/* ✅ Selection Message */
+.selection-status {
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+  color: #5e4b8b;
+  font-weight: 500;
+}
+
+/* 💬 Save Message */
+.save-message {
+  text-align: center;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  color: #d36186;
+}

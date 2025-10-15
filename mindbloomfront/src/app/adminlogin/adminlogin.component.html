@@ -1,0 +1,30 @@
+<div class="row justify-content-center was-validated">
+  <div class="card shadow-lg p-4" style="max-width: 400px; width: 100%;">
+    <h3 class="text-center mb-4 text-primary">Adminlogin Form</h3>
+    <form (ngSubmit)="submitdata()">
+
+
+      <div class="mb-3">
+        <label for="emailid" class="form-label">Email ID</label>
+        <input type="email" [(ngModel)]="adm.emailid" name="em" class="form-control" id="emailid"
+          placeholder="Enter email" required />
+        <div class="invalid-feedback">
+          enter valid Emailid
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" [(ngModel)]="adm.password" name="pass" class="form-control" id="password"
+          placeholder="Enter password" required />
+        <div class="invalid-feedback">
+          password must be contain 8-15 character(must contain one symbol,one capital,one small letter,number)
+        </div>
+      </div>
+
+
+
+      <button type="submit" class="btn btn-primary w-100">Login</button>
+    </form>
+  </div>
+</div>

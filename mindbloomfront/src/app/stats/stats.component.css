@@ -1,0 +1,97 @@
+.stats-container {
+  text-align: center;
+  background-color: #f9f5ff;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.chart-box {
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: inset 0 0 10px rgba(156, 106, 222, 0.1);
+}
+
+.selection-box {
+  margin-top: 10px;
+  background-color: #e8f7ff;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 15px;
+}
+
+.mood-selectors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.day-mood {
+  background-color: #fff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(156, 106, 222, 0.1);
+}
+
+.day-mood label {
+  margin-right: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+select {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.legend-box {
+  margin-top: 20px;
+}
+
+.legend {
+  display: inline-block;
+  margin: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.legend.excellent {
+  background-color: #ffd6d6;
+}
+.legend.great {
+  background-color: #fff3b0;
+}
+.legend.okay {
+  background-color: #c7ffd8;
+}
+.legend.low {
+  background-color: #c7e9ff;
+}
+.legend.terrible {
+  background-color: #f4c2c2;
+}
+
+.next-btn {
+  margin-top: 25px;
+  background-color: #9c6ade;
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.next-btn:hover {
+  background-color: #7a4bd4;
+}

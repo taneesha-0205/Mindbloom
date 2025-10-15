@@ -1,0 +1,26 @@
+<div class="summary-container">
+    <div class="summary-card">
+        <h2>🌞 Your Day Summary</h2>
+
+        <div class="summary-section">
+            <strong>Date:</strong> {{ date }}<br />
+            <strong>Mood:</strong> {{ mood }}
+        </div>
+
+        <div class="summary-section">
+            <strong>Activities:</strong>
+            <ul *ngIf="activities.length > 0; else noActivities">
+                <li *ngFor="let activity of activities">{{ activity }}</li>
+            </ul>
+            <ng-template #noActivities>
+                <p>• No activities selected.</p>
+            </ng-template>
+        </div>
+
+        <button class="back-btn">← Back</button>
+    </div>
+
+    <footer class="footer">
+        ❤️ Reflect. Recharge. Repeat. ❤️
+    </footer>
+</div>

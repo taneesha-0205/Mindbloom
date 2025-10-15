@@ -1,0 +1,24 @@
+.container {
+  max-width: 400px;
+  margin-top: 50px;
+  align-items: center;
+}
+
+.card {
+  border: 1px solid #1c1515;
+}
+
+.card-header {
+  background-color: #99b7d7;
+  color: white;
+}
+
+.btn {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}

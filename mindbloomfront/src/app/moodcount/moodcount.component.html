@@ -1,0 +1,41 @@
+<div class="container">
+  <h1>Mood Count</h1>
+  
+
+  <div class="count-circle">
+    <span>{{ totalCount }}</span>
+  </div>
+
+  <!-- 👇 Manually added emoji mood buttons -->
+  <div class="mood-buttons">
+    <div class="mood" (click)="increment('rad')">
+      <div class="emoji">😄</div>
+      <div class="label">rad</div>
+      <div class="mood-count">{{ rad }}</div>
+    </div>
+
+    <div class="mood" (click)="increment('good')">
+      <div class="emoji">😊</div>
+      <div class="label">good</div>
+      <div class="mood-count">{{ good }}</div>
+    </div>
+
+    <div class="mood" (click)="increment('meh')">
+      <div class="emoji">😐</div>
+      <div class="label">meh</div>
+      <div class="mood-count">{{ meh }}</div>
+    </div>
+
+    <div class="mood" (click)="increment('bad')">
+      <div class="emoji">😟</div>
+      <div class="label">bad</div>
+      <div class="mood-count">{{ bad }}</div>
+    </div>
+
+    <div class="mood" (click)="increment('awful')">
+      <div class="emoji">😢</div>
+      <div class="label">awful</div>
+      <div class="mood-count">{{ awful }}</div>
+    </div>
+  </div>
+</div>

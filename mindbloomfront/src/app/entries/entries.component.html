@@ -1,0 +1,62 @@
+<div class="mood-tracker-container">
+  <header class="tracker-header">
+    <span class="header-icon">🌸</span>
+    <h1>Mood Tracker</h1>
+    <p>Track your feelings daily in a soft pastel world 🌈</p>
+  </header>
+
+  <!-- 📅 Calendar -->
+  <div class="calendar-container">
+    <div class="calendar-header">
+      <button (click)="previousMonth()">←</button>
+      <h2>{{ monthName }} {{ currentYear }}</h2>
+      <button (click)="nextMonth()">→</button>
+    </div>
+
+    <div class="calendar-grid">
+      <div
+        class="calendar-day"
+        *ngFor="let date of calendarDays"
+        [class.empty]="!date"
+        [class.selected]="date && formatDate(date) === selectedDate"
+        (click)="selectDate(date)">
+        <span *ngIf="date">{{ date.getDate() }}</span>
+        <span class="mood-emoji" *ngIf="date && getEmojiForDate(date)">
+          {{ getEmojiForDate(date) }}
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 😊 Mood Selection -->
+  <div class="mood-selection-card">
+    <h2>How are you feeling on {{ selectedDate }}?</h2>
+
+    <div class="mood-grid">
+      <div
+        *ngFor="let mood of moods"
+        class="mood-item"
+        (click)="selectMood(mood.value)"
+        [class.selected]="selectedMood === mood.value">
+        <div class="mood-circle">
+          <span class="mood-emoji">{{ mood.emoji }}</span>
+        </div>
+        <span class="mood-label">{{ mood.label }}</span>
+      </div>
+    </div>
+
+    <!-- Save + Next Buttons -->
+    <div class="button-group">
+      <button class="save-button" (click)="saveMood()">Save Mood</button>
+      <button class="next-button" (click)="nextStep()">Next</button>
+    </div>
+
+    <div *ngIf="selectedMood" class="selection-status">
+      You selected: <strong>{{ selectedMood | titlecase }}</strong>.
+    </div>
+
+    <div *ngIf="saveMessage" class="save-message">
+      {{ saveMessage }}
+    </div>
+  </div>
+</div>

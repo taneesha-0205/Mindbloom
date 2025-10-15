@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(to bottom, #fff1f8, #ffeede);
+  font-family: 'Poppins', sans-serif;
+  padding-top: 50px;
+  color: #444;
+}
+
+.feedback-card {
+  background: linear-gradient(to bottom right, #fff1f8, #ffeede);
+  border-radius: 25px;
+  box-shadow: 0 12px 28px rgba(255, 182, 193, 0.25);
+  max-width: 600px;
+  border: 2px dashed #ffcdd2;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.pastel-input {
+  background-color: #fff5f8 !important;
+  border: 1px solid #ffd6d6 !important;
+  border-radius: 12px;
+  padding: 10px 15px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.pastel-input:focus {
+  border-color: #ff99c8 !important;
+  box-shadow: 0 0 5px rgba(255, 153, 200, 0.5);
+}
+
+.star-rating {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 2rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.star-rating .star.selected {
+  color: #ff99c8;
+  transform: scale(1.1);
+}
+
+.pastel-btn {
+  background-color: #ffccdc;
+  color: #d63384;
+  border: none;
+  font-weight: 600;
+  border-radius: 15px;
+  box-shadow: 0 6px 14px rgba(255, 105, 180, 0.2);
+  transition: all 0.3s ease;
+}
+
+.pastel-btn:hover {
+  background-color: #ffb6c1;
+  transform: scale(1.05);
+}
+
+.success-message {
+  background-color: #d8f6e1;
+  color: #2b7a4b;
+  border: 1px solid #b2ebc3;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-top: 15px;
+  text-align: center;
+}

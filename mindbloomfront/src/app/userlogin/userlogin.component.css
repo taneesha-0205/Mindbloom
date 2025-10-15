@@ -1,0 +1,54 @@
+/* Background */
+body {
+    background-color: #953ee7; /* light gray */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Centered login card */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    background-color: #ac90c6;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+.login-title {
+    color: #1c032e; /* deep purple */
+    font-weight: 600;
+}
+
+/* Input fields */
+input.form-control {
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Login button */
+.login-button {
+    background-color: white;  /* medium purple */
+    color: rgb(221, 183, 183);
+    font-weight: bold;
+    border: none;
+    border-radius: 2rem;
+    padding: 0.6rem 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #f5eefc;
+}
+
+/* Form check (checkbox) styling */
+.form-check-label {
+    font-size: 0.9rem;
+    color: #1b0e0e;
+}
+
+/* Text alignment for smaller form text */
+.form-text {
+    font-size: 0.85rem;
+    color: #1f2b2f;
+}

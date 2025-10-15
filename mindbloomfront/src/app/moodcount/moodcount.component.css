@@ -1,0 +1,81 @@
+.container {
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #ddf0f9;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 2em;
+  color: #555;
+  margin-bottom: 0;
+}
+
+.subtitle {
+  font-size: 0.9em;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.count-circle {
+  width: 120px;
+  height: 120px;
+  background: #f7e4f5;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3em;
+  font-weight: bold;
+  color: #333;
+  border: 6px solid #f6d9f4;
+}
+
+.mood-buttons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #e7d5e0;
+}
+
+.mood {
+  width: 80px;
+  height: 100px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  background-color: #f6daf6; /* New background color */
+}
+
+
+
+.mood:hover {
+  transform: scale(1.05);
+}
+
+.emoji {
+  font-size: 1.8em;
+}
+
+.label {
+  font-size: 1em;
+  color: #444;
+  text-transform: capitalize;
+}
+
+.mood-count {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #333;
+}
